@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  
+  --color-navy: #101C45;
+  --color-gold: #C5A059;
+  --color-paper: #F7F6F2;
+}
+
+:root {
+  --dock-h: calc(4.5rem + env(safe-area-inset-bottom, 0px));
+}
+
+.action-dock { height: var(--dock-h); }
+.dock-item { bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px)); }
+
+@layer base {
+  body { padding-bottom: var(--dock-h); }
+  html { scroll-padding-bottom: var(--dock-h); }
+  section, footer { scroll-margin-top: 5rem; }
+
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply font-sans bg-paper text-navy;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .section-divider {
+    @apply border-t border-navy/10 w-full;
+  }
+  
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-4 bg-navy text-white rounded-none font-medium tracking-widest uppercase text-xs hover:bg-gold transition-all duration-300;
+  }
+  
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-8 py-4 border border-navy text-navy rounded-none font-medium tracking-widest uppercase text-xs hover:bg-navy hover:text-white transition-all duration-300;
+  }
+}
+iframe#nl-badge-frame {
+  display: none !important;
+}

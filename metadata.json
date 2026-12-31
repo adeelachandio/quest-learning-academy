@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Quest Learning Academy",
+  "description": "Professional educational institute for MDCAT, ECAT, LAT \u0026 University Entry Test success.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
